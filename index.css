@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    display: flex;
+  
+}
+
+main{
+    background-color: #1F2937;
+    padding: 200px 100px;
+    min-width: 600px;
+    margin: auto;
+}
+
+h1 {
+    font-family: Karla, sans-serif;
+    font-weight: 800;
+    font-size: 40px;
+    letter-spacing: -2.5%;
+}
+
+#h11 {
+    color: white;
+    margin-bottom: 2px;
+
+}
+
+#h12 {
+    color: #10B981;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+h3 {
+    font-family: Inter, sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: #D5D4D8;
+    margin-top: 2px;
+
+}
+
+#generate-btn {
+    background-color: #10B981;
+    color: white;
+    font-family: Inter, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+
+#password-container {
+    border-top: 1px solid #2F3E53;
+    display: flex;
+    justify-content: space-between;
+    width: 500px;
+    padding-top: 20px;
+
+}
+
+span {
+    background-color: #273549;
+    border-radius: 6px;
+    font-family: Inter, sans-serif;
+    color: #10B981;
+    text-align: center;
+    padding: 5px 10px;
+    font-size: 20px;
+}
